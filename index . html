@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>NextGen Career Guide</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background: #f4f7fb;
+        }
+        header {
+            background: #0077b6;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background: #023e8a;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+        }
+        section {
+            padding: 40px;
+            text-align: center;
+        }
+        .btn {
+            background: #0077b6;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        footer {
+            background: #03045e;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>NextGen Career Guide</h1>
+    <p>Shaping the Future of Every Student</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Services</a>
+    <a href="#">Careers</a>
+    <a href="#">Contact</a>
+</nav>
+
+<section>
+    <h1>Confused About Your Career?</h1>
+    <h3>Stop Worrying About Your Career — Start Planning It Today</h3>
+    <p>Get expert guidance after 10th & 12th. Choose the right path with confidence.</p>
+    <a href="#" class="btn">Book Free Counselling</a>
+</section>
+
+<section>
+    <h2>Why Choose Us</h2>
+    <p>✔ Personalized Guidance</p>
+    <p>✔ Expert Counselling</p>
+    <p>✔ Latest Career Options</p>
+</section>
+
+<section>
+    <h2>Our Services</h2>
+    <p>🎓 Career Counselling</p>
+    <p>📘 Course Selection</p>
+    <p>🏫 College Guidance</p>
+    <p>💼 Government Job Guidance</p>
+</section>
+
+<section>
+    <h2>Contact Us</h2>
+    <p>📞 Phone: 6362478030</p>
+    <p>📧 Email: vinodeshwarayya6326@gmail.com</p>
+</section>
+
+<footer>
+    <p>© 2026 NextGen Career Guide</p>
+</footer>
+
+<!-- WhatsApp Button -->
+<a href="https://wa.me/916362478030" 
+style="position:fixed;bottom:20px;right:20px;
+background:#25D366;color:white;padding:15px;
+border-radius:50%;text-decoration:none;">
+Chat
+</a>
+
+</body>
+</html>
